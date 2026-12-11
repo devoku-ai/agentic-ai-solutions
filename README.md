@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://www.devoku.com/">
-    <img src="REPLACE_WITH_SCREENSHOT_URL" alt="agentic-ai-solutions" />
   </a>
 </p>
 
