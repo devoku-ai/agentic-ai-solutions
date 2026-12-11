@@ -1,0 +1,13 @@
+task,owner,runs_per_month,minutes_per_run,rules_clear,tool_access,error_cost
+Chase overdue invoices,Finance,22,45,5,3,3
+Route shared inbox emails,Support,600,1,4,5,2
+Draft quotes from price sheet,Sales,120,12,5,4,4
+Reorder stock at threshold,Ecommerce,30,15,5,5,3
+Weekly competitor price check,Marketing,4,60,4,4,1
+Reconcile bank feed to ledger,Finance,20,40,3,2,5
+Screen inbound job applications,HR,80,6,2,4,5
+Write board summary,Executive,1,180,1,3,5
+Update CRM after calls,Sales,200,5,4,4,2
+Renew SSL and domain checklist,IT,2,30,5,2,2
+Approve vendor refunds,Finance,15,10,2,3,5
+Tag support tickets by topic,Support,900,1,3,5,1
