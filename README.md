@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.devoku.com/">
-<img width="1568" height="392" alt="image" src="https://github.com/user-attachments/assets/b1fbd823-663b-4fd3-8f88-406d205c4101" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/0716a83d-2384-4f75-8afb-f4fa8380325f" />
 
   </a>
 </p>
