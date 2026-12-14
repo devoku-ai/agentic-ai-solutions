@@ -4,7 +4,7 @@
   <a href="https://www.devoku.com/">
   </a>
 </p>
-
+<img src="./assets/automator-run.png" width="880">
 Most [agentic AI solutions](https://www.devoku.com/agentic-ai-platform/) fail in the same two places. The team picks a task that was never a good fit, and then nobody watches the agent once it runs on its own. This repo gives you two small Python scripts that cover both. One ranks your tasks by how well they suit an agent. The other simulates a scheduled job with retries and a supervisor, so you can see what oversight is worth before you buy or build anything.
 
 Both scripts use only the Python standard library. Python 3.8 or newer is enough. For the platform side, the examples in this repo follow Devoku, which runs every agent on an always on Devoku computer, where one computer can run many agents, with a supervisor and manager oversight.
