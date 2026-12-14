@@ -4,7 +4,6 @@
   <a href="https://www.devoku.com/">
   </a>
 </p>
-<img width="1025" height="712" alt="automator-run" src="https://github.com/user-attachments/assets/e2b5386b-b88d-4283-be03-09b98816acd8" />
 Most [agentic AI solutions](https://www.devoku.com/agentic-ai-platform/) fail in the same two places. The team picks a task that was never a good fit, and then nobody watches the agent once it runs on its own. This repo gives you two small Python scripts that cover both. One ranks your tasks by how well they suit an agent. The other simulates a scheduled job with retries and a supervisor, so you can see what oversight is worth before you buy or build anything.
 
 Both scripts use only the Python standard library. Python 3.8 or newer is enough. For the platform side, the examples in this repo follow Devoku, which runs every agent on an always on Devoku computer, where one computer can run many agents, with a supervisor and manager oversight.
@@ -119,7 +118,7 @@ The fourth row in the table above is a good first pilot. It is also one of the c
 ```
 
 ### Run it on Devoku
-
+<img src="./assets/automator-run.png" width="880" alt="Devoku Automator running a daily 07:00 overdue-invoices job">
 1. Create an agent on a Devoku computer and describe the job in chat.
 2. Paste the rules from the spec into the chat. When the agent asks for logins, add them to Devoku Secrets.
 3. Open the Automator and set the first run for 07:00, repeating every day.
