@@ -118,7 +118,9 @@ The fourth row in the table above is a good first pilot. It is also one of the c
 ```
 
 ### Run it on Devoku
-<img src="./assets/automator-run.png" width="880" alt="Devoku Automator running a daily 07:00 overdue-invoices job">
+<img width="1025" height="712" alt="automator-run" src="https://github.com/user-attachments/assets/7e608e35-0d53-498a-bef0-f51021c3fe37" />
+
+
 1. Create an agent on a Devoku computer and describe the job in chat.
 2. Paste the rules from the spec into the chat. When the agent asks for logins, add them to Devoku Secrets.
 3. Open the Automator and set the first run for 07:00, repeating every day.
