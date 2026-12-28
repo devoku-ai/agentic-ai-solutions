@@ -151,6 +151,16 @@ python -m unittest discover -s tests
 
 Score your own tasks, pilot the top one, and keep the run record. When you are ready to run the job unattended, Devoku lets you pick a computer size and a model, then describe the job in chat.
 
+## Related repositories
+
+- [ai-agent-automation](https://github.com/devoku-ai/ai-agent-automation): lint scheduled agent job specs and plan runs, skips and cost.
+- [what-are-ai-agents](https://github.com/devoku-ai/what-are-ai-agents): a four question test that sorts bots into chatbot, workflow or agent.
+- [custom-ai-agents](https://github.com/devoku-ai/custom-ai-agents): turn a process checklist into an agent's rules and schedule.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): see which agent failed, fix the run and chart recent runs.
+- [agentic-ai-infrastructure](https://github.com/devoku-ai/agentic-ai-infrastructure): pack agents onto computers and price the fleet.
+- [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check run by a browser agent.
+- [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
+
 ## Contributing
 
 Pull requests are welcome. Add a task row to the sample CSV, adjust a weight with a reason in the description, or extend the simulation with a failure mode you have seen in production. Keep the scripts on the standard library only.
