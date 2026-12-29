@@ -160,6 +160,7 @@ Score your own tasks, pilot the top one, and keep the run record. When you are r
 - [agentic-ai-infrastructure](https://github.com/devoku-ai/agentic-ai-infrastructure): pack agents onto computers and price the fleet.
 - [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check run by a browser agent.
 - [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
+- [ai-desktop-agent](https://github.com/devoku-ai/ai-desktop-agent): set up an agent on a cloud computer and sort desktop jobs by the tool that fits.
 
 ## Contributing
 
